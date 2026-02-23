@@ -1,0 +1,25 @@
+{
+  "name": "@jdslibs/is",
+  "version": "1.0.0",
+  "description": "The verify type lib!",
+  "keywords": [
+    "type",
+    "jds",
+    "joaodacarrossa"
+  ],
+  "homepage": "https://github.com/Joaodacarrossa/is#readme",
+  "bugs": {
+    "url": "https://github.com/Joaodacarrossa/is/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Joaodacarrossa/is.git"
+  },
+  "license": "ISC",
+  "author": "Joaodacarrossa & Comunidade Joaodacarrossa Co.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
